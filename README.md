@@ -9,11 +9,11 @@ Computer Science (Co-op) at <img src="./assets/otu.png" height="18" alt="Ontario
 ## Experience
 
 <p>
-  <img src="./assets/td.png" height="20" alt="TD Bank" align="absmiddle" /> &nbsp;<strong>TD Bank</strong> · Incoming Data Engineer Intern/Co-op · <em>Jan 2027 · Toronto, ON</em>
+  <img src="./assets/td.png" width="20" height="20" alt="TD Bank" align="absmiddle" /> &nbsp;<strong>TD Bank</strong> · Incoming Data Engineer Intern/Co-op · <em>Jan 2027 · Toronto, ON</em>
 </p>
 
 <p>
-  <img src="./assets/ema.jpg" height="20" alt="Ema Nonprofit Technologies" align="absmiddle" /> &nbsp;<strong>Ema Nonprofit Technologies</strong> · Full-Stack Developer · <em>May 2026 – Dec 2026 · Remote</em>
+  <img src="./assets/ema.jpg" width="20" height="20" alt="Ema Nonprofit Technologies" align="absmiddle" /> &nbsp;<strong>Ema Nonprofit Technologies</strong> · Full-Stack Developer · <em>May 2026 – Dec 2026 · Remote</em>
 </p>
 
 ## Featured Project

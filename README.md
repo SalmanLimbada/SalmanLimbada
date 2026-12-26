@@ -12,17 +12,24 @@
 
 ## Experience
 
-<p>
-  <img src="./assets/td.png" width="20" height="20" alt="TD Bank" align="absmiddle" /> &nbsp;<strong>TD Bank</strong> · Incoming Data Engineer Intern/Co-op · <em>Jan 2027 · Toronto, ON</em>
-</p>
-
-<p>
-  <img src="./assets/ema.jpg" width="20" height="20" alt="Ema Nonprofit Technologies" align="absmiddle" /> &nbsp;<strong>Ema Nonprofit Technologies</strong> · Full-Stack Developer · <em>May 2026 – Dec 2026 · Remote</em>
-</p>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="middle"><img src="./assets/td.png" width="24" height="24" alt="TD Bank" /></td>
+      <td align="left"><strong>TD Bank</strong> — Incoming Data Engineer Intern/Co-op<br /><sub>Jan 2027 · Toronto, ON</sub></td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><img src="./assets/ema.jpg" width="24" height="24" alt="Ema Nonprofit Technologies" /></td>
+      <td align="left"><strong>Ema Nonprofit Technologies</strong> — Full-Stack Developer<br /><sub>May 2026 – Dec 2026 · Remote</sub></td>
+    </tr>
+  </table>
+</div>
 
 ## Featured Project
 
-**[JobTrace](https://github.com/SalmanLimbada/JobTrace)** — Full-stack job application tracker (Next.js, TypeScript, Supabase) with a Chrome extension that cuts logging time by **80%**.
+<p align="center">
+  <a href="https://github.com/SalmanLimbada/JobTrace"><strong>JobTrace</strong></a> — Full-stack job application tracker (Next.js, TypeScript, Supabase) with a Chrome extension that cuts logging time by <strong>80%</strong>.
+</p>
 
 ## Tech Stack
 
@@ -30,15 +37,41 @@
   <table>
     <tr>
       <td align="left"><strong>Languages</strong></td>
-      <td align="left"><img src="https://skillicons.dev/icons?i=py,cs,ts,js,java,html,css" height="32" alt="Languages" /></td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=py" height="32" alt="Python" title="Python" />
+        <img src="https://skillicons.dev/icons?i=cs" height="32" alt="C#" title="C#" />
+        <img src="https://skillicons.dev/icons?i=ts" height="32" alt="TypeScript" title="TypeScript" />
+        <img src="https://skillicons.dev/icons?i=js" height="32" alt="JavaScript" title="JavaScript" />
+        <img src="https://skillicons.dev/icons?i=java" height="32" alt="Java" title="Java" />
+        <img src="https://skillicons.dev/icons?i=html" height="32" alt="HTML" title="HTML" />
+        <img src="https://skillicons.dev/icons?i=css" height="32" alt="CSS" title="CSS" />
+      </td>
     </tr>
     <tr>
       <td align="left"><strong>Web &amp; Backend</strong></td>
-      <td align="left"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vue,nodejs,express,dotnet" height="32" alt="Web and Backend" /></td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=react" height="32" alt="React" title="React" />
+        <img src="https://skillicons.dev/icons?i=nextjs" height="32" alt="Next.js" title="Next.js" />
+        <img src="https://skillicons.dev/icons?i=tailwind" height="32" alt="Tailwind CSS" title="Tailwind CSS" />
+        <img src="https://skillicons.dev/icons?i=vue" height="32" alt="Vue.js" title="Vue.js" />
+        <img src="https://skillicons.dev/icons?i=nodejs" height="32" alt="Node.js" title="Node.js" />
+        <img src="https://skillicons.dev/icons?i=express" height="32" alt="Express.js" title="Express.js" />
+        <img src="https://skillicons.dev/icons?i=dotnet" height="32" alt=".NET" title=".NET" />
+      </td>
     </tr>
     <tr>
       <td align="left"><strong>Data &amp; Cloud</strong></td>
-      <td align="left"><img src="https://skillicons.dev/icons?i=postgres,supabase,azure,git,github,vercel,linux,vscode,powershell" height="32" alt="Data and Cloud" /></td>
+      <td align="left">
+        <img src="https://skillicons.dev/icons?i=postgres" height="32" alt="PostgreSQL" title="PostgreSQL" />
+        <img src="https://skillicons.dev/icons?i=supabase" height="32" alt="Supabase" title="Supabase" />
+        <img src="https://skillicons.dev/icons?i=azure" height="32" alt="Azure" title="Azure" />
+        <img src="https://skillicons.dev/icons?i=git" height="32" alt="Git" title="Git" />
+        <img src="https://skillicons.dev/icons?i=github" height="32" alt="GitHub" title="GitHub" />
+        <img src="https://skillicons.dev/icons?i=vercel" height="32" alt="Vercel" title="Vercel" />
+        <img src="https://skillicons.dev/icons?i=linux" height="32" alt="Linux" title="Linux" />
+        <img src="https://skillicons.dev/icons?i=vscode" height="32" alt="VS Code" title="VS Code" />
+        <img src="https://skillicons.dev/icons?i=powershell" height="32" alt="PowerShell" title="PowerShell" />
+      </td>
     </tr>
   </table>
 </div>

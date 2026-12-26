@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  Computer Science (Co-op) at <img src="./assets/otu.png" height="18" alt="Ontario Tech University logo" align="absmiddle" /> <strong>Ontario Tech University</strong> · Full-stack &amp; data engineering, exploring AI engineering
+  CS (Co-op) @ <img src="./assets/otu.png" height="18" alt="Ontario Tech University logo" align="absmiddle" /> <strong>Ontario Tech University</strong><br />
+  <sub>Full-stack · Data Engineering · AI Engineering</sub>
 </p>
 
 <p align="center">

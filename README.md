@@ -31,7 +31,5 @@ Computer Science (Co-op) at <img src="./assets/otu.png" height="18" alt="Ontario
 ## Stats
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com?user=SalmanLimbada&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=58a6ff&currStreakNum=58a6ff&sideLabels=8b949e&dates=8b949e&stroke=30363d" height="150" alt="GitHub Streak" align="left" />
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg?v=2" height="150" alt="Profile Stats" align="right" />
+  <img src="https://streak-stats.demolab.com?user=SalmanLimbada&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=58a6ff&currStreakNum=58a6ff&sideLabels=8b949e&dates=8b949e&stroke=30363d" height="150" alt="GitHub Streak" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/SalmanLimbada/SalmanLimbada/main/profile-summary-card-output/github_dark/3-stats.svg?v=2" height="150" alt="Profile Stats" />
 </p>
-<br clear="both" />

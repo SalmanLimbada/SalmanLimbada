@@ -1,12 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:003C71,100:0d1117&height=140&section=header&text=Salman%20Limbada&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="Salman Limbada" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=2200&pause=1800&color=79C0FF&center=true&vCenter=true&width=520&height=54&lines=Salman+Limbada" alt="Salman Limbada" />
 </p>
 
-Computer Science (Co-op) at <img src="./assets/otu.png" height="18" alt="Ontario Tech University logo" align="absmiddle" /> **Ontario Tech University**
-
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=15&duration=2800&pause=1000&color=58A6FF&vCenter=true&width=360&height=24&lines=Full-stack+development;Data+engineering;Exploring+AI+engineering" alt="Focus areas" />
-</p>
+Computer Science (Co-op) at <img src="./assets/otu.png" height="18" alt="Ontario Tech University logo" align="absmiddle" /> **Ontario Tech University** · Full-stack & data engineering, exploring AI engineering
 
 <p align="left">
   <a href="https://www.linkedin.com/in/salman-limbada/"><img src="https://img.shields.io/badge/LinkedIn-salman--limbada-0A66C2?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:salmanlimbada86@gmail.com"><img src="https://img.shields.io/badge/Email-salmanlimbada86%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://komarev.com/ghpvc/?username=SalmanLimbada&style=flat-square&color=003C71&label=views" alt="Profile views" />

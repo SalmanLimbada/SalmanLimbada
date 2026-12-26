@@ -26,14 +26,25 @@
 
 ## Tech Stack
 
-| | |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=py,cs,ts,js,java,html,css" height="32" alt="Languages" /> |
-| **Web & Backend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vue,nodejs,express,dotnet" height="32" alt="Web and Backend" /> |
-| **Data & Cloud** | <img src="https://skillicons.dev/icons?i=postgres,supabase,azure,git,github,vercel,linux,vscode,powershell" height="32" alt="Data and Cloud" /> |
+<div align="center">
+  <table>
+    <tr>
+      <td align="left"><strong>Languages</strong></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=py,cs,ts,js,java,html,css" height="32" alt="Languages" /></td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Web &amp; Backend</strong></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vue,nodejs,express,dotnet" height="32" alt="Web and Backend" /></td>
+    </tr>
+    <tr>
+      <td align="left"><strong>Data &amp; Cloud</strong></td>
+      <td align="left"><img src="https://skillicons.dev/icons?i=postgres,supabase,azure,git,github,vercel,linux,vscode,powershell" height="32" alt="Data and Cloud" /></td>
+    </tr>
+  </table>
+</div>
 
 ## Stats
 
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=SalmanLimbada&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=58a6ff&currStreakNum=58a6ff&sideLabels=8b949e&dates=8b949e&stroke=30363d" height="150" alt="GitHub Streak" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/SalmanLimbada/SalmanLimbada/main/profile-summary-card-output/github_dark/3-stats.svg?v=2" height="150" alt="Profile Stats" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SalmanLimbada&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=58a6ff&currStreakNum=58a6ff&sideLabels=8b949e&dates=8b949e&stroke=30363d" height="150" alt="GitHub Streak" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/SalmanLimbada/SalmanLimbada/main/profile-summary-card-output/github_dark/3-stats.svg?v=2" height="150" alt="Profile Stats" />
 </p>

@@ -28,10 +28,26 @@ Computer Science (Co-op) at <img src="./assets/otu.png" height="18" alt="Ontario
 | **Web & Backend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vue,nodejs,express,dotnet" height="32" alt="Web and Backend" /> |
 | **Data & Cloud** | <img src="https://skillicons.dev/icons?i=postgres,supabase,azure,git,github,vercel,linux,vscode,powershell" height="32" alt="Data and Cloud" /> |
 
-<sub>Also: SQL Server (T-SQL) · Blazor · Azure Functions · Socket.io · D3.js · Pinia · xUnit · bUnit · pandas · NumPy · Seaborn · Matplotlib · Power BI</sub>
-
 ## Stats
 
 <p align="left">
   <img src="https://streak-stats.demolab.com?user=SalmanLimbada&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=58a6ff&currStreakNum=58a6ff&sideLabels=8b949e&dates=8b949e&stroke=30363d" height="150" alt="GitHub Streak" />
+</p>
+
+<p align="left">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" height="150" alt="Profile Stats" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" height="150" alt="Most Commit Language" />
+</p>
+
+<p align="left">
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" height="150" alt="Repos Per Language" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" height="150" alt="Productive Time" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SalmanLimbada&theme=github-compact&hide_border=true&bg_color=0d111700&color=58a6ff&line=58a6ff&point=ffffff" alt="Activity Graph" />
+</p>
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/SalmanLimbada/SalmanLimbada/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </p>

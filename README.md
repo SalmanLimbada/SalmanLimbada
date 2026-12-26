@@ -12,18 +12,14 @@
 
 ## Experience
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" valign="middle"><img src="./assets/td.png" width="24" height="24" alt="TD Bank" /></td>
-      <td align="left"><strong>TD Bank</strong> — Incoming Data Engineer Intern/Co-op<br /><sub>Jan 2027 · Toronto, ON</sub></td>
-    </tr>
-    <tr>
-      <td align="center" valign="middle"><img src="./assets/ema.jpg" width="24" height="24" alt="Ema Nonprofit Technologies" /></td>
-      <td align="left"><strong>Ema Nonprofit Technologies</strong> — Full-Stack Developer<br /><sub>May 2026 – Dec 2026 · Remote</sub></td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <img src="./assets/td.png" width="20" height="20" alt="TD Bank" align="absmiddle" /> &nbsp;<strong>TD Bank</strong> — Incoming Data Engineer Intern/Co-op<br />
+  <sub>Jan 2027 · Toronto, ON</sub>
+</p>
+<p align="center">
+  <img src="./assets/ema.jpg" width="20" height="20" alt="Ema Nonprofit Technologies" align="absmiddle" /> &nbsp;<strong>Ema Nonprofit Technologies</strong> — Full-Stack Developer<br />
+  <sub>May 2026 – Dec 2026 · Remote</sub>
+</p>
 
 ## Featured Project
 

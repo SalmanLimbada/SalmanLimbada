@@ -36,5 +36,4 @@ Computer Science (Co-op) at <img src="./assets/otu.png" height="18" alt="Ontario
 
 <p align="left">
   <img src="./profile-summary-card-output/github_dark/3-stats.svg" height="150" alt="Profile Stats" />
-  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" height="150" alt="Productive Time" />
 </p>
